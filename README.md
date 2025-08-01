@@ -2,6 +2,8 @@
 
 A simple command-line number guessing game built with Node.js. The game generates a random number between 1 and 100, and the player has to guess it within a limited number of attempts based on the selected difficulty level.
 
+> **Challenge Source:** This project is based on the [Number Guessing Game challenge](https://roadmap.sh/projects/number-guessing-game) from [roadmap.sh](https://roadmap.sh).
+
 ## Features
 
 - **Multiple Difficulty Levels:**
